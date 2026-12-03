@@ -102,7 +102,7 @@ export default function UtmBuilder({ latestBlogs = [] }) {
   return (
     <>
       <SeoHead
-        title="Free Marketing UTM Campaign URL Builder · Lumenia CRM"
+        title="Free Marketing UTM Campaign URL Builder · Empire Lane Solution"
         description="Generate trackable UTM campaign URLs for Google Analytics, CRMs, and marketing. Instantly add utm_source, utm_medium, and campaign tags for free."
         path="/tools/utm-builder"
         jsonLd={{
@@ -125,7 +125,7 @@ export default function UtmBuilder({ latestBlogs = [] }) {
                     <Link href="/" className="flex items-center gap-2.5">
                         <LogoMark size={34} />
                         <span className="font-extrabold text-[17px] tracking-tight leading-none text-slate-900">
-                            Lumenia CRM
+                            Empire Lane Solution
                         </span>
                     </Link>
 
@@ -346,14 +346,14 @@ export default function UtmBuilder({ latestBlogs = [] }) {
               <div>
                 <h3 className="font-extrabold text-base">Want to trace lead sources automatically?</h3>
                 <p className="text-xs text-brand-100/90 leading-relaxed max-w-md mt-1 font-normal">
-                  In Lumenia CRM, when leads click your UTM campaign links and sign up, their profile is automatically tagged with the campaign source, giving you full ROI tracking.
+                  In Empire Lane Solution, when leads click your UTM campaign links and sign up, their profile is automatically tagged with the campaign source, giving you full ROI tracking.
                 </p>
               </div>
               <Link
                 href="/register"
                 className="px-5 py-3 bg-white hover:bg-slate-50 text-brand-700 rounded-xl text-xs font-extrabold shadow-sm whitespace-nowrap transition-all hover:scale-[1.02] active:scale-[0.98]"
               >
-                Get Lumenia CRM Free
+                Get Empire Lane Solution Free
               </Link>
             </div>
 

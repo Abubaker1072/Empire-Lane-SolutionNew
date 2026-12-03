@@ -49,7 +49,7 @@ export function LogoMark({ size = 32, className = '' }) {
       {/* Inner top-shine for depth */}
       <rect width="40" height="20" rx="11" fill="url(#lf-mark-shine)" />
 
-      {/* Bloom mark — two soft overlapping circles, evoking "Lumenia" (light) and
+      {/* Bloom mark — two soft overlapping circles, evoking "Empire Lane Solution" (light) and
           two things meeting in one place. Abstract on purpose: reads clean at 16px. */}
       <circle cx="15.5" cy="16" r="9" fill="white" opacity="0.95" />
       <circle cx="25" cy="25" r="7.5" fill="white" opacity="0.5" />

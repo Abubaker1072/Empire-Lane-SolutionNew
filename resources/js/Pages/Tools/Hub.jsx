@@ -73,11 +73,11 @@ export default function Hub({ latestBlogs = [] }) {
   const faqs = [
     {
       q: "Are these business tools really 100% free?",
-      a: "Yes, completely free. There are no credit cards, hidden costs, or trials. We offer these tools to help startup founders, marketing teams, and freelancers grow their business, and to introduce them to the full suite of Lumenia CRM features."
+      a: "Yes, completely free. There are no credit cards, hidden costs, or trials. We offer these tools to help startup founders, marketing teams, and freelancers grow their business, and to introduce them to the full suite of Empire Lane Solution features."
     },
     {
-      q: "Do I need to create a Lumenia CRM account to use them?",
-      a: "No account is required to generate signatures, write cold emails, or build invoices. However, connecting these tools to a free Lumenia CRM workspace allows you to save your data, track invoice payment statuses, and send campaigns directly."
+      q: "Do I need to create a Empire Lane Solution account to use them?",
+      a: "No account is required to generate signatures, write cold emails, or build invoices. However, connecting these tools to a free Empire Lane Solution workspace allows you to save your data, track invoice payment statuses, and send campaigns directly."
     },
     {
       q: "Will you show ads or add watermarks to my signatures or invoices?",
@@ -88,8 +88,8 @@ export default function Hub({ latestBlogs = [] }) {
   return (
     <>
       <SeoHead
-        title="Free Business & Sales Tools · Lumenia CRM"
-        description="Discover free B2B business tools by Lumenia CRM. Design HTML email signatures, generate PDF invoices, scan for AEO/AI engine optimization, and grow your traffic."
+        title="Free Business & Sales Tools · Empire Lane Solution"
+        description="Discover free B2B business tools by Empire Lane Solution. Design HTML email signatures, generate PDF invoices, scan for AEO/AI engine optimization, and grow your traffic."
         path="/tools"
         jsonLd={{
           '@context': 'https://schema.org',
@@ -110,7 +110,7 @@ export default function Hub({ latestBlogs = [] }) {
                     <Link href="/" className="flex items-center gap-2.5">
                         <LogoMark size={34} />
                         <span className="font-extrabold text-[17px] tracking-tight leading-none text-slate-900">
-                            Lumenia CRM
+                            Empire Lane Solution
                         </span>
                     </Link>
 

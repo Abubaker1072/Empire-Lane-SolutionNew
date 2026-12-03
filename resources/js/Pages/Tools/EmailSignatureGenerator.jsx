@@ -102,7 +102,7 @@ export default function EmailSignatureGenerator({ latestBlogs = [] }) {
     const brandingHtml = includeBranding ? `
       <tr>
         <td style="padding-top: 12px; font-size: 10px; color: #94a3b8; font-family: ${fontFamily}; line-height: 1.2;">
-          Created with <a href="${window.location.origin}" style="color: ${themeColor}; text-decoration: none; font-weight: bold;">Lumenia CRM</a>
+          Created with <a href="${window.location.origin}" style="color: ${themeColor}; text-decoration: none; font-weight: bold;">Empire Lane Solution</a>
         </td>
       </tr>
     ` : ''
@@ -243,7 +243,7 @@ export default function EmailSignatureGenerator({ latestBlogs = [] }) {
   return (
     <>
       <SeoHead
-        title="Free Email Signature Generator · Lumenia CRM"
+        title="Free Email Signature Generator · Empire Lane Solution"
         description="Design and build a professional HTML email signature for Gmail, Outlook, or Apple Mail. Choose from responsive templates, customize brand colors, add social links, and logos."
         path="/tools/email-signature-generator"
         jsonLd={{
@@ -265,7 +265,7 @@ export default function EmailSignatureGenerator({ latestBlogs = [] }) {
                     <Link href="/" className="flex items-center gap-2.5">
                         <LogoMark size={34} />
                         <span className="font-extrabold text-[17px] tracking-tight leading-none text-slate-900">
-                            Lumenia CRM
+                            Empire Lane Solution
                         </span>
                     </Link>
 
@@ -619,7 +619,7 @@ export default function EmailSignatureGenerator({ latestBlogs = [] }) {
                       className="rounded border-slate-300 text-brand-600 focus:ring-brand-500"
                     />
                     <label htmlFor="includeBranding" className="text-xs text-slate-600 font-medium">
-                      Include a tiny "Powered by Lumenia CRM" badge (supports free tool)
+                      Include a tiny "Powered by Empire Lane Solution" badge (supports free tool)
                     </label>
                   </div>
                 </div>
@@ -692,7 +692,7 @@ export default function EmailSignatureGenerator({ latestBlogs = [] }) {
               <div>
                 <h3 className="font-extrabold text-base">Want to send email campaigns with this signature?</h3>
                 <p className="text-xs text-brand-100/90 leading-relaxed max-w-md mt-1 font-normal">
-                  Connect your SMTP server, design automated follow-up sequences, and track your open/click analytics inside a free Lumenia CRM workspace.
+                  Connect your SMTP server, design automated follow-up sequences, and track your open/click analytics inside a free Empire Lane Solution workspace.
                 </p>
               </div>
               <Link

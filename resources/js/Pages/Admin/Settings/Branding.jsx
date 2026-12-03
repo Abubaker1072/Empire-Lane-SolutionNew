@@ -63,7 +63,7 @@ export default function Branding({ custom_logo_url }) {
 
     const downloadLink = document.createElement('a')
     downloadLink.href = url
-    downloadLink.download = 'lumeniacrm-logo.svg'
+    downloadLink.download = 'Empire Lane Solution-logo.svg'
     document.body.appendChild(downloadLink)
     downloadLink.click()
     document.body.removeChild(downloadLink)
@@ -91,7 +91,7 @@ export default function Branding({ custom_logo_url }) {
       const pngUrl = canvas.toDataURL('image/png')
       const downloadLink = document.createElement('a')
       downloadLink.href = pngUrl
-      downloadLink.download = 'lumeniacrm-logo.png'
+      downloadLink.download = 'Empire Lane Solution-logo.png'
       document.body.appendChild(downloadLink)
       downloadLink.click()
       document.body.removeChild(downloadLink)

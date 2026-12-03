@@ -113,7 +113,7 @@ function BrandPanel({ form }) {
         <div className="w-9 h-9 rounded-xl bg-white/15 backdrop-blur-sm flex items-center justify-center ring-1 ring-white/25">
           <LogoMark size={20} />
         </div>
-        <span className="text-[15px] font-bold tracking-tight">Lumenia CRM</span>
+        <span className="text-[15px] font-bold tracking-tight">Empire Lane Solution</span>
       </div>
 
       <div className="relative z-10 space-y-5">

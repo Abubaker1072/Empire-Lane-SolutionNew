@@ -109,11 +109,11 @@
                 $logoSrc = $logoUrl ? asset($logoUrl) : asset('favicon.svg');
             @endphp
             <div class="logo-wrapper">
-                <img src="{{ $logoSrc }}" alt="LumeniaCRM Logo" class="logo-img" width="48" height="48">
+                <img src="{{ $logoSrc }}" alt="Empire Lane Solution Logo" class="logo-img" width="48" height="48">
             </div>
 
             <h1 class="email-title">Verify your email address</h1>
-            <p class="email-subtitle">Welcome to LumeniaCRM! We're excited to have you.</p>
+            <p class="email-subtitle">Welcome to Empire Lane Solution! We're excited to have you.</p>
 
             <p class="email-text">
                 Hi {{ $user->name }},<br><br>
@@ -136,7 +136,7 @@
             </p>
 
             <p class="footer-text" style="margin-top: 24px;">
-                &copy; {{ date('Y') }} LumeniaCRM. All rights reserved.
+                &copy; {{ date('Y') }} Empire Lane Solution. All rights reserved.
             </p>
         </div>
     </div>

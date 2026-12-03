@@ -79,7 +79,7 @@ export default function Seo({ seo, app_url }) {
                       type="text"
                       value={data.meta_title}
                       onChange={e => setData('meta_title', e.target.value)}
-                      placeholder="LumeniaCRM - Turn Leads into Revenue"
+                      placeholder="Empire Lane Solution - Turn Leads into Revenue"
                       className="w-full h-9 px-3 text-[12.5px] rounded-lg border border-slate-200 focus:border-brand-600 focus:ring-2 focus:ring-brand-100 transition-all outline-none text-slate-750"
                     />
                     {errors.meta_title && <p className="text-red-500 text-[11px] mt-1">{errors.meta_title}</p>}

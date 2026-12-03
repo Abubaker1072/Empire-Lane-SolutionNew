@@ -103,14 +103,14 @@ export default function InvoiceGenerator({ latestBlogs = [] }) {
     },
     {
       q: "Can I automatically send and track invoices inside a CRM?",
-      a: "Yes! In Lumenia CRM, you can generate invoices directly from won deals. The system auto-numbers invoices, emails the client a secure payment link, and sends automatic follow-up reminders if the invoice becomes overdue."
+      a: "Yes! In Empire Lane Solution, you can generate invoices directly from won deals. The system auto-numbers invoices, emails the client a secure payment link, and sends automatic follow-up reminders if the invoice becomes overdue."
     }
   ]
 
   return (
     <>
       <SeoHead
-        title="Free Online Invoice Generator · Lumenia CRM"
+        title="Free Online Invoice Generator · Empire Lane Solution"
         description="Generate professional PDF invoices for clients instantly. Customize invoice fields, calculate taxes, add items, and download/print for free. No signup needed."
         path="/tools/invoice-generator"
         jsonLd={{
@@ -159,7 +159,7 @@ export default function InvoiceGenerator({ latestBlogs = [] }) {
                     <Link href="/" className="flex items-center gap-2.5">
                         <LogoMark size={34} />
                         <span className="font-extrabold text-[17px] tracking-tight leading-none text-slate-900">
-                            Lumenia CRM
+                            Empire Lane Solution
                         </span>
                     </Link>
 
@@ -502,7 +502,7 @@ export default function InvoiceGenerator({ latestBlogs = [] }) {
               href="/register"
               className="px-5 py-3 bg-white hover:bg-slate-50 text-brand-700 rounded-xl text-xs font-extrabold shadow-sm whitespace-nowrap transition-all hover:scale-[1.02] active:scale-[0.98]"
             >
-              Get Lumenia CRM Free
+              Get Empire Lane Solution Free
             </Link>
           </div>
 

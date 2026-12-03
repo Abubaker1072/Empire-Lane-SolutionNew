@@ -115,15 +115,15 @@ export default function ProposalWriter({ latestBlogs = [] }) {
       a: "Simply click 'Print Proposal / Save PDF' to open the system print dialog. Change your printing destination to 'Save as PDF', select your desired page margins, and click Save."
     },
     {
-      q: "Can I manage contracts and proposals inside Lumenia CRM?",
-      a: "Yes! Lumenia CRM allows you to create custom proposals and contracts directly from client profiles. When the client signs the contract, the deal automatically updates to 'Won', and a corresponding invoicing schedule is generated instantly."
+      q: "Can I manage contracts and proposals inside Empire Lane Solution?",
+      a: "Yes! Empire Lane Solution allows you to create custom proposals and contracts directly from client profiles. When the client signs the contract, the deal automatically updates to 'Won', and a corresponding invoicing schedule is generated instantly."
     }
   ]
 
   return (
     <>
       <SeoHead
-        title="Free Online B2B Proposal & Contract Writer · Lumenia CRM"
+        title="Free Online B2B Proposal & Contract Writer · Empire Lane Solution"
         description="Draft and generate professional B2B project proposals and freelance contracts. Customize templates, outline service deliverables, add pricing, and print as PDF for free."
         path="/tools/proposal-writer"
         jsonLd={{
@@ -171,7 +171,7 @@ export default function ProposalWriter({ latestBlogs = [] }) {
                     <Link href="/" className="flex items-center gap-2.5">
                         <LogoMark size={34} />
                         <span className="font-extrabold text-[17px] tracking-tight leading-none text-slate-900">
-                            Lumenia CRM
+                            Empire Lane Solution
                         </span>
                     </Link>
 

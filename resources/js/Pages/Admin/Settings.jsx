@@ -401,7 +401,7 @@ export default function AdminSettings({ user, custom_logo_url, setting, models, 
     const url = URL.createObjectURL(svgBlob)
     const downloadLink = document.createElement('a')
     downloadLink.href = url
-    downloadLink.download = 'lumeniacrm-logo.svg'
+    downloadLink.download = 'Empire Lane Solution-logo.svg'
     document.body.appendChild(downloadLink)
     downloadLink.click()
     document.body.removeChild(downloadLink)
@@ -426,7 +426,7 @@ export default function AdminSettings({ user, custom_logo_url, setting, models, 
       const pngUrl = canvas.toDataURL('image/png')
       const downloadLink = document.createElement('a')
       downloadLink.href = pngUrl
-      downloadLink.download = 'lumeniacrm-logo.png'
+      downloadLink.download = 'Empire Lane Solution-logo.png'
       document.body.appendChild(downloadLink)
       downloadLink.click()
       document.body.removeChild(downloadLink)
@@ -1551,7 +1551,7 @@ export default function AdminSettings({ user, custom_logo_url, setting, models, 
                           id="seo_title"
                           value={seoForm.data.meta_title}
                           onChange={e => seoForm.setData('meta_title', e.target.value)}
-                          placeholder="LumeniaCRM - Lead Management Engine"
+                          placeholder="Empire Lane Solution - Lead Management Engine"
                           className="h-9 text-[12.5px] rounded-lg mt-0.5"
                         />
                         {seoForm.errors.meta_title && <p className="text-red-500 text-[11px] mt-0.5">{seoForm.errors.meta_title}</p>}

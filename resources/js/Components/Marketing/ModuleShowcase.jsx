@@ -8,7 +8,7 @@ export const MODULES = [
         tag: 'AI Prospecting',
         icon: Search,
         title: 'Stop guessing who to reach out to.',
-        copy: "Type who you're looking for the way you'd describe it to a colleague, industry, title, company size, location. Lumenia searches Apollo.io and People Data Labs at the same time, ranks results by fit, and imports verified people straight into your workspace.",
+        copy: "Type who you're looking for the way you'd describe it to a colleague, industry, title, company size, location. Empire Lane Solution searches Apollo.io and People Data Labs at the same time, ranks results by fit, and imports verified people straight into your workspace.",
         image: '/images/marketing/prospecting-data.jpg',
         alt: 'Analytics dashboard on a laptop screen showing lead data charts',
     },
