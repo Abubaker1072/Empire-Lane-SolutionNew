@@ -130,7 +130,7 @@ export default function Sidebar({ open, onToggle }) {
   const user      = props?.auth?.user
   const organization = props?.organization
   const plan      = props?.plan
-  const brandName = organization?.name || 'CRM'
+  const brandName = organization?.name || 'Empire Lane Solution'
   const { can } = usePermissions()
 
   const hasModule = (key) => !key || plan?.modules?.includes(key)

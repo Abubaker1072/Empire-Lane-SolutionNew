@@ -150,7 +150,7 @@ export default function Register({ appDomain, draft }) {
           <div className="card-content">
             {/* Brand */}
             <div className="login-brand">
-              <Logo size={28} showText={true} text="LumeniaCRM" textColor="text-slate-900" textClassName="text-[17px] font-bold" />
+              <Logo size={28} showText={true} text="Empire Lane Solution" textColor="text-slate-900" textClassName="text-[17px] font-bold" />
             </div>
 
             <div className="login-header">

@@ -65,7 +65,7 @@ export default function GoogleWorkspace({ name, email, avatar, appDomain }) {
         <div className="login-card">
           <div className="card-content">
             <div className="login-brand">
-              <Logo size={28} showText={true} text="LumeniaCRM" textColor="text-slate-900" textClassName="text-[17px] font-bold" />
+              <Logo size={28} showText={true} text="Empire Lane Solution" textColor="text-slate-900" textClassName="text-[17px] font-bold" />
             </div>
 
             <div className="login-header">

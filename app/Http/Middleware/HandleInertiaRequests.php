@@ -64,7 +64,7 @@ class HandleInertiaRequests extends Middleware
                     ->toArray();
             }),
             'seo' => [
-                'meta_title'       => \App\Models\SystemSetting::getCached('seo_meta_title', 'LumeniaCRM - Turn Leads into Revenue'),
+                'meta_title'       => \App\Models\SystemSetting::getCached('seo_meta_title', 'Empire Lane Solution - Turn Leads into Revenue'),
                 'meta_description' => \App\Models\SystemSetting::getCached('seo_meta_description', 'Manage leads, campaigns, and pipelines in one unified platform.'),
                 'meta_keywords'    => \App\Models\SystemSetting::getCached('seo_meta_keywords', 'crm, leadflow, lead tracking, prospecting'),
             ],

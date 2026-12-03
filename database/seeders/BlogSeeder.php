@@ -14,13 +14,13 @@ class BlogSeeder extends Seeder
             [
                 'title'       => 'Built-In Dialer: Call Leads Straight From Your CRM',
                 'subtitle'    => 'Click to call, log every conversation automatically, and stop losing call notes in a separate app.',
-                'description' => 'How Lumenia CRM\'s built-in Dialer lets you call leads directly from their profile, with every call, recording, and SMS logged automatically to the lead timeline.',
+                'description' => 'How Empire Lane Solution\'s built-in Dialer lets you call leads directly from their profile, with every call, recording, and SMS logged automatically to the lead timeline.',
                 'tags'        => ['Dialer', 'Sales Calls', 'Twilio', 'CRM Features'],
                 'image_path'  => 'https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80',
                 'body' => <<<HTML
 <p>Sales teams lose more deals to bad follow-up logistics than to bad pitches. A rep finds a promising lead, calls them from a personal phone or a separate dialer app, and then has to remember to go back into the CRM later and write up what happened. Half the time, that note never gets written. The context is gone by the next call.</p>
 
-<p>Lumenia CRM's built-in Dialer removes that gap entirely. Every call happens from inside the lead's own profile, and every call, in or out, is logged automatically the moment it ends.</p>
+<p>Empire Lane Solution's built-in Dialer removes that gap entirely. Every call happens from inside the lead's own profile, and every call, in or out, is logged automatically the moment it ends.</p>
 
 <h2>Call a lead without leaving their profile</h2>
 <p>Open any lead, click <strong>Call</strong>, and the CRM bridges your phone with theirs. No dialing a number by hand, no switching to a separate app, no losing your place in the pipeline. You can also quick-dial by searching any lead's name, company, or number directly from the Dialer page if you're working through a list rather than a single record.</p>
@@ -38,7 +38,7 @@ class BlogSeeder extends Seeder
 <p>The same connected Twilio number handles SMS. Send a one-off text to a lead directly from their profile, and both sent and received messages are logged the same way calls are — no separate texting app, no copy-pasting a number out of the CRM to text someone from your phone.</p>
 
 <h2>Who has access to it</h2>
-<p>Dialer is included on every paid Lumenia CRM plan, starting with Starter. You supply your own Twilio credentials and pay Twilio directly for call and SMS usage, so there's no markup on your calling costs — you're only ever paying for the CRM subscription and whatever Twilio actually bills you for.</p>
+<p>Dialer is included on every paid Empire Lane Solution plan, starting with Starter. You supply your own Twilio credentials and pay Twilio directly for call and SMS usage, so there's no markup on your calling costs — you're only ever paying for the CRM subscription and whatever Twilio actually bills you for.</p>
 
 <p>If you're currently juggling a CRM, a separate dialer, and a notebook full of call notes, connecting a Twilio account and turning on the Dialer is usually a fifteen-minute setup that removes all three extra steps at once.</p>
 HTML,
@@ -46,13 +46,13 @@ HTML,
             [
                 'title'       => 'AI Lead Search: Find Verified Prospects in Plain English',
                 'subtitle'    => 'Describe who you\'re looking for the way you\'d describe it to a colleague, and get real, verified contacts back.',
-                'description' => 'How Lumenia CRM\'s AI-powered lead search turns a plain-English description of your ideal customer into a list of verified, importable contacts, with no manual list-building.',
+                'description' => 'How Empire Lane Solution\'s AI-powered lead search turns a plain-English description of your ideal customer into a list of verified, importable contacts, with no manual list-building.',
                 'tags'        => ['AI Lead Search', 'Prospecting', 'Lead Generation', 'CRM Features'],
                 'image_path'  => 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
                 'body' => <<<HTML
 <p>Building a prospect list the old way means exporting from a directory, cross-referencing job titles by hand, and cleaning out the contacts with dead emails before you can even start reaching out. It's hours of work before a single message goes out.</p>
 
-<p>Lumenia CRM's AI Lead Search skips straight to the list. Type who you're looking for the way you'd describe it to a colleague, and it searches verified data providers, ranks results by fit, and imports matching people directly into your workspace.</p>
+<p>Empire Lane Solution's AI Lead Search skips straight to the list. Type who you're looking for the way you'd describe it to a colleague, and it searches verified data providers, ranks results by fit, and imports matching people directly into your workspace.</p>
 
 <h2>Describe your ideal customer, not a filter form</h2>
 <p>Instead of clicking through a dozen dropdown filters, you write a sentence: industry, title, company size, location, whatever matters for your business. The AI parses that description into the underlying search criteria and returns a ranked list of people who actually match it — not a rough approximation.</p>
@@ -72,13 +72,13 @@ HTML,
             [
                 'title'       => 'Automated Follow-Up Emails: Recover Deals That Went Quiet',
                 'subtitle'    => 'Build a multi-step follow-up sequence once per campaign, and let it chase down anyone who never opened the first email.',
-                'description' => 'How Lumenia CRM\'s automated, AI-assisted follow-up sequences re-engage leads who never opened your first email, without any manual re-sending.',
+                'description' => 'How Empire Lane Solution\'s automated, AI-assisted follow-up sequences re-engage leads who never opened your first email, without any manual re-sending.',
                 'tags'        => ['Email Campaigns', 'Follow-Ups', 'Sales Automation', 'CRM Features'],
                 'image_path'  => 'https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=1200&q=80',
                 'body' => <<<HTML
 <p>Most leads don't say no. They just don't open the first email. A single send, with no follow-up, leaves a lot of real interest sitting untouched in an inbox nobody checked that week.</p>
 
-<p>Lumenia CRM's Email Campaigns feature builds a follow-up sequence directly into every campaign, so the leads who missed your first message get a second, third, or fourth chance automatically, without anyone manually re-sending anything.</p>
+<p>Empire Lane Solution's Email Campaigns feature builds a follow-up sequence directly into every campaign, so the leads who missed your first message get a second, third, or fourth chance automatically, without anyone manually re-sending anything.</p>
 
 <h2>A sequence that only reaches the people who need it</h2>
 <p>Each campaign has its own <strong>Automated Follow-Up Sequence</strong> toggle, right on the create page. Turn it on, and you can add up to ten follow-up steps, each with its own delay and its own subject and body. Every step only sends to a lead who <strong>hasn't opened or clicked</strong> anything earlier in that same campaign — the moment someone engages, the sequence stops for them. Nobody gets three follow-ups after they've already replied.</p>
@@ -98,11 +98,11 @@ HTML,
             [
                 'title'       => 'Kanban or Timeline: Two Ways to See Your Sales Pipeline',
                 'subtitle'    => 'A drag-and-drop board for the big picture, and a chronological view for exactly what happened and when.',
-                'description' => 'Why Lumenia CRM gives you both a Kanban board and a Timeline view of your sales pipeline, and when to use each one.',
+                'description' => 'Why Empire Lane Solution gives you both a Kanban board and a Timeline view of your sales pipeline, and when to use each one.',
                 'tags'        => ['Pipeline', 'Kanban', 'Sales Process', 'CRM Features'],
                 'image_path'  => 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80',
                 'body' => <<<HTML
-<p>Every deal needs two different questions answered at different times: "where does everything stand right now?" and "what actually happened on this specific deal, in order?" A single view rarely answers both well, which is why Lumenia CRM's pipeline gives you two.</p>
+<p>Every deal needs two different questions answered at different times: "where does everything stand right now?" and "what actually happened on this specific deal, in order?" A single view rarely answers both well, which is why Empire Lane Solution's pipeline gives you two.</p>
 
 <h2>Kanban: the whole pipeline at a glance</h2>
 <p>The Kanban board is a column-per-stage view of every deal in flight. Drag a card between stages as a deal moves forward, filter by tag or status to focus on a segment of the pipeline, and see instantly what's stuck in one place too long. It's the view for a Monday pipeline review, or for a manager who wants the shape of the whole pipeline without reading a report.</p>
@@ -111,20 +111,20 @@ HTML,
 <p>Open any individual lead and the Timeline shows every logged event in order — emails sent and opened, calls made with their recordings, WhatsApp messages once that's live, notes, and stage changes, all on one chronological thread. When you're prepping for a call, this is what you read first: not a summary, but exactly what was said and when, so you're never starting a conversation without the context of everything that came before it.</p>
 
 <h2>Why both matter</h2>
-<p>A board without a timeline tells you a deal is "stuck in Proposal" but not why. A timeline without a board tells you everything about one lead but nothing about the twenty others waiting behind it. Lumenia CRM keeps both views a click apart, so switching between "what's the state of everything" and "what's the story of this one thing" doesn't mean switching tools.</p>
+<p>A board without a timeline tells you a deal is "stuck in Proposal" but not why. A timeline without a board tells you everything about one lead but nothing about the twenty others waiting behind it. Empire Lane Solution keeps both views a click apart, so switching between "what's the state of everything" and "what's the story of this one thing" doesn't mean switching tools.</p>
 
 <h2>Included on every plan</h2>
 <p>Both the Kanban board and the per-lead Timeline are core CRM features, included on the Free plan and every paid tier above it — they're not something you have to upgrade to unlock. What changes as you move up the plans is how many leads and team members you can run through them, and which additional channels (Dialer, Email Campaigns) feed activity into that timeline.</p>
 HTML,
             ],
             [
-                'title'       => 'Free, Starter, Pro, or Premium: Which Lumenia CRM Plan Fits Your Team?',
+                'title'       => 'Free, Starter, Pro, or Premium: Which Empire Lane Solution Plan Fits Your Team?',
                 'subtitle'    => 'A plain-language breakdown of what each tier actually includes, so you can pick the right one the first time.',
-                'description' => 'A breakdown of Lumenia CRM\'s Free, Starter, Pro, and Premium plans — what each tier includes, who each one is built for, and what changes as you move up.',
+                'description' => 'A breakdown of Empire Lane Solution\'s Free, Starter, Pro, and Premium plans — what each tier includes, who each one is built for, and what changes as you move up.',
                 'tags'        => ['Pricing', 'Plans', 'CRM Features'],
                 'image_path'  => 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
                 'body' => <<<HTML
-<p>Picking a CRM plan shouldn't require a spreadsheet of your own. Here's what each Lumenia CRM tier actually includes, in plain language, so you can pick the right one without a sales call.</p>
+<p>Picking a CRM plan shouldn't require a spreadsheet of your own. Here's what each Empire Lane Solution tier actually includes, in plain language, so you can pick the right one without a sales call.</p>
 
 <h2>Free — everything you need to get organized</h2>
 <p>The Free plan is free forever, not a trial. It includes core lead and pipeline management, the Kanban board and Timeline view, AI-powered lead search, projects, client invoicing, CSV and Google Sheets import/export, reporting, and roles and permissions for your team — capped at 200 leads and 20 team members. It's built for a team that wants to get organized before deciding whether to pay for anything at all.</p>

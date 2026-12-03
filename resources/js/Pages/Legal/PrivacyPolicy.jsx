@@ -8,8 +8,8 @@ export default function PrivacyPolicy() {
     return (
         <>
             <SeoHead
-                title="Privacy Policy · Lumenia CRM"
-                description="How Lumenia Lab Pvt. Ltd. collects, uses, stores, and protects data for Lumenia CRM customers and website visitors."
+                title="Privacy Policy · Empire Lane Solution"
+                description="How Empire Lane Solution collects, uses, stores, and protects data for Empire Lane Solution customers and website visitors."
                 path="/privacy-policy"
             />
 
@@ -24,7 +24,7 @@ export default function PrivacyPolicy() {
                     <div className="prose-legal space-y-10 text-slate-700 leading-relaxed">
                         <section>
                             <p>
-                                Lumenia Lab Pvt. Ltd. ("Lumenia Lab", "we", "us") operates Lumenia CRM, a subscription
+                                Empire Lane Solution ("Empire Lane Solution", "we", "us") operates Empire Lane Solution, a subscription
                                 software product for managing leads, sales pipelines, email and WhatsApp campaigns,
                                 invoicing, and client projects. This policy explains what data we collect through our
                                 website and application at {typeof window !== 'undefined' ? window.location.host : 'Empire Lane Solution.com'},
@@ -57,7 +57,7 @@ export default function PrivacyPolicy() {
 
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">3. Who we share data with</h2>
-                            <p className="mb-3">We share data only with service providers needed to run Lumenia CRM, under contractual confidentiality obligations:</p>
+                            <p className="mb-3">We share data only with service providers needed to run Empire Lane Solution, under contractual confidentiality obligations:</p>
                             <ul className="list-disc pl-5 space-y-2">
                                 <li>Payment gateway and card processors, to complete subscription charges.</li>
                                 <li>Cloud hosting and storage providers, to run the application and store files you upload.</li>
@@ -91,7 +91,7 @@ export default function PrivacyPolicy() {
                             <p>
                                 You can review, correct, export, or delete the data in your workspace at any time from
                                 your account settings. To request a full export or deletion of your account, email{' '}
-                                <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a>{' '}
+                                <a href="mailto:hello@empirelanesolution.com" className="text-brand-600 hover:underline">hello@empirelanesolution.com</a>{' '}
                                 and we'll act on it within a reasonable timeframe.
                             </p>
                         </section>
@@ -116,8 +116,8 @@ export default function PrivacyPolicy() {
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">9. Contact us</h2>
                             <p>
-                                Lumenia Lab Pvt. Ltd. — Lahore, Punjab, Pakistan<br />
-                                Email: <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a><br />
+                                Empire Lane Solution — Lahore, Punjab, Pakistan<br />
+                                Email: <a href="mailto:hello@empirelanesolution.com" className="text-brand-600 hover:underline">hello@empirelanesolution.com</a><br />
                                 Phone: <a href="tel:+923354455494" className="text-brand-600 hover:underline">+92 335 445 5494</a>
                             </p>
                         </section>

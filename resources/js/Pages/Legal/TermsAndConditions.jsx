@@ -8,8 +8,8 @@ export default function TermsAndConditions() {
     return (
         <>
             <SeoHead
-                title="Terms & Conditions · Lumenia CRM"
-                description="The terms that govern use of Lumenia CRM, provided by Lumenia Lab Pvt. Ltd."
+                title="Terms & Conditions · Empire Lane Solution"
+                description="The terms that govern use of Empire Lane Solution, provided by Empire Lane Solution"
                 path="/terms-and-conditions"
             />
 
@@ -24,8 +24,8 @@ export default function TermsAndConditions() {
                     <div className="prose-legal space-y-10 text-slate-700 leading-relaxed">
                         <section>
                             <p>
-                                These Terms & Conditions ("Terms") govern access to and use of Lumenia CRM, a software
-                                product owned and operated by Lumenia Lab Pvt. Ltd. ("Lumenia Lab", "we", "us"), including
+                                These Terms & Conditions ("Terms") govern access to and use of Empire Lane Solution, a software
+                                product owned and operated by Empire Lane Solution ("Empire Lane Solution", "we", "us"), including
                                 the marketing website, the application, the free tools under <code>/tools</code>, and any
                                 related services. By creating a workspace or using the site, you agree to these Terms.
                             </p>
@@ -34,7 +34,7 @@ export default function TermsAndConditions() {
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">1. The service</h2>
                             <p>
-                                Lumenia CRM is sold as a subscription (SaaS), with a free tier and paid plans above it.
+                                Empire Lane Solution is sold as a subscription (SaaS), with a free tier and paid plans above it.
                                 Your workspace and the features available to it depend on the plan you choose, as
                                 described on our{' '}
                                 <a href="/#pricing" className="text-brand-600 hover:underline">pricing page</a> and our{' '}
@@ -65,7 +65,7 @@ export default function TermsAndConditions() {
 
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">4. Acceptable use</h2>
-                            <p className="mb-3">You agree not to use Lumenia CRM to:</p>
+                            <p className="mb-3">You agree not to use Empire Lane Solution to:</p>
                             <ul className="list-disc pl-5 space-y-2">
                                 <li>Send unsolicited bulk email, spam, or WhatsApp messages that violate Meta's Business Messaging Policy.</li>
                                 <li>Upload unlawful, infringing, or fraudulent content, or data you don't have the right to store.</li>
@@ -101,7 +101,7 @@ export default function TermsAndConditions() {
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">7. Intellectual property</h2>
                             <p>
-                                Lumenia CRM's software, design, and branding are owned by Lumenia Lab Pvt. Ltd. Using the
+                                Empire Lane Solution's software, design, and branding are owned by Empire Lane Solution Using the
                                 service doesn't transfer any of that intellectual property to you.
                             </p>
                         </section>
@@ -109,8 +109,8 @@ export default function TermsAndConditions() {
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">8. Service availability and liability</h2>
                             <p>
-                                We work to keep Lumenia CRM available and reliable but don't guarantee uninterrupted
-                                service. To the extent permitted by law, Lumenia Lab's liability for any claim relating to
+                                We work to keep Empire Lane Solution available and reliable but don't guarantee uninterrupted
+                                service. To the extent permitted by law, Empire Lane Solution's liability for any claim relating to
                                 the service is limited to the amount you paid us in the 12 months before the claim arose.
                                 We're not liable for indirect or consequential losses.
                             </p>
@@ -136,8 +136,8 @@ export default function TermsAndConditions() {
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">11. Contact us</h2>
                             <p>
-                                Lumenia Lab Pvt. Ltd. — Lahore, Punjab, Pakistan<br />
-                                Email: <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a><br />
+                                Empire Lane Solution — Lahore, Punjab, Pakistan<br />
+                                Email: <a href="mailto:hello@empirelanesolution.com" className="text-brand-600 hover:underline">hello@empirelanesolution.com</a><br />
                                 Phone: <a href="tel:+923354455494" className="text-brand-600 hover:underline">+92 335 445 5494</a>
                             </p>
                         </section>

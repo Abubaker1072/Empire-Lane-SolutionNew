@@ -13,8 +13,8 @@ export default function Index({ blogs }) {
   return (
     <>
       <SeoHead
-        title="Blog · LumeniaCRM"
-        description="Read the latest articles, guides, and updates on pipeline management, customer relations, and business growth from the team at LumeniaCRM."
+        title="Blog · Empire Lane Solution"
+        description="Read the latest articles, guides, and updates on pipeline management, customer relations, and business growth from the team at Empire Lane Solution."
         path="/blog"
         jsonLd={blogs.data.length > 0 ? {
           '@context': 'https://schema.org',
@@ -33,7 +33,7 @@ export default function Index({ blogs }) {
         <header className="sticky top-0 z-50 bg-[rgb(var(--brand-tint))]/85 backdrop-blur-md border-b border-slate-100">
           <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
             <Link href="/" className="flex items-center gap-2">
-              <Logo size={32} showText={true} text="LumeniaCRM" textClassName="text-[17px] font-extrabold" />
+              <Logo size={32} showText={true} text="Empire Lane Solution" textClassName="text-[17px] font-extrabold" />
             </Link>
             <nav className="hidden md:flex items-center gap-6 text-[14px] font-semibold text-slate-600">
               <Link href="/" className="hover:text-brand-600 transition-colors">Home</Link>
@@ -57,7 +57,7 @@ export default function Index({ blogs }) {
           
           <div className="max-w-4xl mx-auto px-6 text-center">
             <h1 className="text-4xl md:text-5xl font-black text-slate-900 tracking-tight leading-tight mb-6">
-              The <span className="bg-gradient-to-r from-brand-600 to-brand2-600 bg-clip-text text-transparent">LumeniaCRM</span> Blog
+              The <span className="bg-gradient-to-r from-brand-600 to-brand2-600 bg-clip-text text-transparent">Empire Lane Solution</span> Blog
             </h1>
             <p className="text-lg text-slate-500 max-w-xl mx-auto leading-relaxed font-normal">
               Practical advice, design system deep dives, and expert pipeline tips to help you build relationships and win more sales.

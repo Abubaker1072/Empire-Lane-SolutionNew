@@ -37,7 +37,7 @@ export default function GuestLayout({ children }) {
 
                 {/* Footer copy */}
                 <p className="text-white/20 text-xs">
-                    &copy; {new Date().getFullYear()} Lumenia CRM by Lumenia Lab.
+                    &copy; {new Date().getFullYear()} Empire Lane Solution by Empire Lane Solution.
                 </p>
             </div>
 
@@ -56,7 +56,7 @@ export default function GuestLayout({ children }) {
                 </div>
 
                 <p className="mt-8 text-slate-400 text-xs text-center lg:hidden">
-                    &copy; {new Date().getFullYear()} Lumenia CRM. All rights reserved.
+                    &copy; {new Date().getFullYear()} Empire Lane Solution. All rights reserved.
                 </p>
             </div>
         </div>

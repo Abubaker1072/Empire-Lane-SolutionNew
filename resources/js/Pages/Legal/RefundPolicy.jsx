@@ -8,8 +8,8 @@ export default function RefundPolicy() {
     return (
         <>
             <SeoHead
-                title="Refund & Return Policy · Lumenia CRM"
-                description="Refund, cancellation, and return terms for Lumenia CRM subscriptions."
+                title="Refund & Return Policy · Empire Lane Solution"
+                description="Refund, cancellation, and return terms for Empire Lane Solution subscriptions."
                 path="/refund-policy"
             />
 
@@ -24,7 +24,7 @@ export default function RefundPolicy() {
                     <div className="prose-legal space-y-10 text-slate-700 leading-relaxed">
                         <section>
                             <p>
-                                Lumenia CRM is a subscription software service — there is no physical product to return.
+                                Empire Lane Solution is a subscription software service — there is no physical product to return.
                                 This policy explains when a subscription charge is eligible for a refund.
                             </p>
                         </section>
@@ -33,7 +33,7 @@ export default function RefundPolicy() {
                             <h2 className="text-xl font-bold text-slate-900 mb-3">1. First-time subscribers — 7-day guarantee</h2>
                             <p>
                                 If you subscribe to a paid plan (Starter, Pro, or Premium) for the first time and decide it's
-                                not right for you, email <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a>{' '}
+                                not right for you, email <a href="mailto:hello@empirelanesolution.com" className="text-brand-600 hover:underline">hello@empirelanesolution.com</a>{' '}
                                 within 7 days of your first payment and we'll refund that charge in full to your original
                                 payment method. This guarantee applies once per organization.
                             </p>
@@ -88,7 +88,7 @@ export default function RefundPolicy() {
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">7. Requesting a refund</h2>
                             <p>
-                                Email <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a>{' '}
+                                Email <a href="mailto:hello@empirelanesolution.com" className="text-brand-600 hover:underline">hello@empirelanesolution.com</a>{' '}
                                 or call <a href="tel:+923354455494" className="text-brand-600 hover:underline">+92 335 445 5494</a>{' '}
                                 with your workspace name, the email on the account, and the reason for the request. We
                                 reply to every refund request within one business day.
@@ -98,8 +98,8 @@ export default function RefundPolicy() {
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">8. Contact us</h2>
                             <p>
-                                Lumenia Lab Pvt. Ltd. — Lahore, Punjab, Pakistan<br />
-                                Email: <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a><br />
+                                Empire Lane Solution — Lahore, Punjab, Pakistan<br />
+                                Email: <a href="mailto:hello@empirelanesolution.com" className="text-brand-600 hover:underline">hello@empirelanesolution.com</a><br />
                                 Phone: <a href="tel:+923354455494" className="text-brand-600 hover:underline">+92 335 445 5494</a>
                             </p>
                         </section>

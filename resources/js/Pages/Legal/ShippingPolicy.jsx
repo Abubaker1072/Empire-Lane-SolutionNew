@@ -8,8 +8,8 @@ export default function ShippingPolicy() {
     return (
         <>
             <SeoHead
-                title="Shipping & Service Delivery Policy · Lumenia CRM"
-                description="How and when Lumenia CRM access and support are delivered after purchase."
+                title="Shipping & Service Delivery Policy · Empire Lane Solution"
+                description="How and when Empire Lane Solution access and support are delivered after purchase."
                 path="/shipping-policy"
             />
 
@@ -24,7 +24,7 @@ export default function ShippingPolicy() {
                     <div className="prose-legal space-y-10 text-slate-700 leading-relaxed">
                         <section>
                             <p>
-                                Lumenia CRM is a digital service — nothing is physically shipped. This policy explains
+                                Empire Lane Solution is a digital service — nothing is physically shipped. This policy explains
                                 how access to the product is delivered once you sign up or subscribe, and how ongoing
                                 service and support work.
                             </p>
@@ -80,8 +80,8 @@ export default function ShippingPolicy() {
                         <section>
                             <h2 className="text-xl font-bold text-slate-900 mb-3">6. Contact us</h2>
                             <p>
-                                Lumenia Lab Pvt. Ltd. — Lahore, Punjab, Pakistan<br />
-                                Email: <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a><br />
+                                Empire Lane Solution — Lahore, Punjab, Pakistan<br />
+                                Email: <a href="mailto:hello@empirelanesolution.com" className="text-brand-600 hover:underline">hello@empirelanesolution.com</a><br />
                                 Phone: <a href="tel:+923354455494" className="text-brand-600 hover:underline">+92 335 445 5494</a>
                             </p>
                         </section>

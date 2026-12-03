@@ -21,8 +21,8 @@ export default function Changelog() {
     return (
         <>
             <SeoHead
-                title="Changelog · Lumenia CRM"
-                description="Recent product updates and improvements to Lumenia CRM: new features, workflow changes, and what shipped each month."
+                title="Changelog · Empire Lane Solution"
+                description="Recent product updates and improvements to Empire Lane Solution: new features, workflow changes, and what shipped each month."
                 path="/changelog"
             />
 
@@ -33,7 +33,7 @@ export default function Changelog() {
                     <p className="text-brand-600 text-xs font-bold uppercase tracking-widest mb-3">Product updates</p>
                     <h1 className="text-4xl font-black text-slate-900 mb-4">Changelog</h1>
                     <p className="text-slate-500 text-lg mb-14">
-                        What's shipped recently in Lumenia CRM. Bug fixes and small polish passes aren't listed
+                        What's shipped recently in Empire Lane Solution. Bug fixes and small polish passes aren't listed
                         individually here — this covers the changes that affect how you use the product.
                     </p>
 

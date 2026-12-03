@@ -63,7 +63,7 @@ export function LogoMark({ size = 32, className = '' }) {
  * Props:
  *   size        — icon size in px (default 32)
  *   showText    — whether to render the wordmark (default true)
- *   text        — wordmark text (default 'Lumenia CRM')
+ *   text        — wordmark text (default 'Empire Lane Solution')
  *   className   — container classes
  *   textClassName — text classes
  *   textColor   — tailwind text color class; defaults to slate-900 for light bg
@@ -71,7 +71,7 @@ export function LogoMark({ size = 32, className = '' }) {
 export default function Logo({
   size = 32,
   showText = true,
-  text = 'Lumenia CRM',
+  text = 'Empire Lane Solution',
   className = '',
   textClassName = '',
   textColor = 'text-slate-900',

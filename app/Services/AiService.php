@@ -82,15 +82,15 @@ class AiService
             }
 
             if (str_contains($msg, 'urdu') || str_contains($msg, 'pooch') || str_contains($msg, 'baat')) {
-                return "Ji haan, main Urdu mein bhi baat kar sakta hoon! Aap LumeniaCRM ke baare mein kya jaanna chahte hain?";
+                return "Ji haan, main Urdu mein bhi baat kar sakta hoon! Aap Empire Lane Solution ke baare mein kya jaanna chahte hain?";
             }
 
             if (str_contains($msg, 'feature') || str_contains($msg, 'subscribe') || str_contains($msg, 'why choose') || str_contains($msg, 'product') || str_contains($msg, 'pricing') || str_contains($msg, 'workflow')) {
-                return "LumeniaCRM is the all-in-one workspace for managing leads, pipeline, emails, and invoicing without jumping between tools. Since everything's free right now, there's no risk to take it for a spin.";
+                return "Empire Lane Solution is the all-in-one workspace for managing leads, pipeline, emails, and invoicing without jumping between tools. Since everything's free right now, there's no risk to take it for a spin.";
             }
 
             if (str_contains($msg, 'hi') || str_contains($msg, 'hello') || str_contains($msg, 'hey') || str_contains($msg, 'aoa') || str_contains($msg, 'salam')) {
-                return "Hey there! I'm the automated assistant for LumeniaCRM. How can I help you with your workspace, leads, or pipeline today?";
+                return "Hey there! I'm the automated assistant for Empire Lane Solution. How can I help you with your workspace, leads, or pipeline today?";
             }
 
             return "That's a great question! I'm running in demo/offline mode right now, but if you drop your email address, I'll make sure one of our teammates follows up with you first thing to help!";

@@ -21,9 +21,9 @@ class ChatbotKnowledgeSeeder extends Seeder
     {
         $entries = [
             [
-                'title' => 'What LumeniaCRM is',
+                'title' => 'What Empire Lane Solution is',
                 'content' => <<<'TXT'
-LumeniaCRM is an all-in-one CRM for small and mid-size sales teams and agencies: lead management, email campaigns, a drag-and-drop sales pipeline, client invoicing, AI-powered lead prospecting, and WhatsApp automation, all in one workspace.
+Empire Lane Solution is an all-in-one CRM for small and mid-size sales teams and agencies: lead management, email campaigns, a drag-and-drop sales pipeline, client invoicing, AI-powered lead prospecting, and WhatsApp automation, all in one workspace.
 
 Each customer gets their own isolated workspace (we call it a "tenant"). Sign up, and you get a private workspace — your leads, pipeline, invoices, and team are never visible to any other customer.
 TXT,
@@ -56,7 +56,7 @@ TXT,
                 'content' => <<<'TXT'
 On the Premium plan, customers can connect their own WhatsApp Business number. Incoming messages get an instant automated reply drafted from that customer's own knowledge base (their FAQ, pricing, hours) — never a generic or made-up answer. When a conversation shows real buying intent, it's automatically turned into a lead on their pipeline.
 
-This is a separate feature from the live chat widget on our own website — the WhatsApp bot is a customer-facing product feature we sell to businesses using LumeniaCRM to talk to their own customers.
+This is a separate feature from the live chat widget on our own website — the WhatsApp bot is a customer-facing product feature we sell to businesses using Empire Lane Solution to talk to their own customers.
 TXT,
             ],
             [

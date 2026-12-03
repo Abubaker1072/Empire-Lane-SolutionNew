@@ -62,7 +62,7 @@ class AppServiceProvider extends ServiceProvider
 
         VerifyEmail::toMailUsing(function (object $notifiable, string $url) {
             return (new MailMessage)
-                ->subject('Verify Email Address - LumeniaCRM')
+                ->subject('Verify Email Address - Empire Lane Solution')
                 ->view('emails.verify-email', ['url' => $url, 'user' => $notifiable]);
         });
     }

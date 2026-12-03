@@ -7,7 +7,7 @@ import { createRoot } from 'react-dom/client';
 import { Component } from 'react';
 import { reportError } from './lib/reportError';
 
-const appName = import.meta.env.VITE_APP_NAME || 'LumeniaCRM';
+const appName = import.meta.env.VITE_APP_NAME || 'Empire Lane Solution';
 
 // Catch anything that escapes React's render tree (async callbacks, timers,
 // event handlers not wrapped by an error boundary) so it still ends up in

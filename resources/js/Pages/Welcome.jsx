@@ -97,12 +97,12 @@ const TESTIMONIALS = [
 
 const FAQS = [
     { q: 'Do I need a credit card to sign up?', a: 'No. The free plan stays free and trials do not ask for card details. You only add billing information if you choose to upgrade.' },
-    { q: 'How does AI lead search actually work?', a: 'Type who you are looking for in plain English, industry, title, company size, location, whatever matters to you. Lumenia queries Apollo.io and People Data Labs at the same time and brings back verified people with an email, phone number, and LinkedIn profile already filled in.' },
+    { q: 'How does AI lead search actually work?', a: 'Type who you are looking for in plain English, industry, title, company size, location, whatever matters to you. Empire Lane Solution queries Apollo.io and People Data Labs at the same time and brings back verified people with an email, phone number, and LinkedIn profile already filled in.' },
     { q: 'What are batches and groups for?', a: 'Every import or manual add lands in a batch automatically. You can also build your own groups, by campaign, region, or however you organize your work, so you are never scrolling one long list.' },
     { q: 'Do follow up emails really send on their own?', a: 'Yes, once you turn it on for a campaign. Set how long to wait, and anyone who has not opened your email gets a follow up automatically, on the schedule you chose.' },
     { q: 'Which AI models power the chatbot?', a: 'You can connect OpenAI, Kimi, or Claude. Whichever you choose reads from a knowledge base you write yourself, so answers sound like you, not a generic script, and it can carry the full conversation with a lead.' },
     { q: 'Does the chatbot actually create leads?', a: 'Yes. The moment a conversation shows real interest, a pricing question, wanting a demo, whatever counts as a signal for you, it creates the lead and drops it straight into your pipeline, already tagged.' },
-    { q: 'Is my workspace data separated from other companies using Lumenia CRM?', a: 'Yes. Every workspace is isolated at the database level. Nobody outside your team can see your leads, emails, or pipeline.' },
+    { q: 'Is my workspace data separated from other companies using Empire Lane Solution?', a: 'Yes. Every workspace is isolated at the database level. Nobody outside your team can see your leads, emails, or pipeline.' },
 ];
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
@@ -247,7 +247,7 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
     return (
         <div className="min-h-screen bg-brand-tint font-sans antialiased">
             <SeoHead
-                title={seo.meta_title || 'LumeniaCRM'}
+                title={seo.meta_title || 'Empire Lane Solution'}
                 description={seo.meta_description || ''}
                 keywords={seo.meta_keywords}
                 path="/"
@@ -256,7 +256,7 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
                     {
                         '@context': 'https://schema.org',
                         '@type': 'SoftwareApplication',
-                        name: 'LumeniaCRM',
+                        name: 'Empire Lane Solution',
                         applicationCategory: 'BusinessApplication',
                         operatingSystem: 'Web',
                         description: seo.meta_description || undefined,
@@ -291,7 +291,7 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
                         <Link href="/" className="flex items-center gap-2.5">
                             <LogoMark size={34} />
                             <span className="font-extrabold text-[17px] tracking-tight leading-none text-slate-900">
-                                Lumenia CRM
+                                Empire Lane Solution
                             </span>
                         </Link>
 
@@ -430,7 +430,7 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
                             Built to replace the mess, not add to it.
                         </motion.h2>
                         <motion.p variants={fadeUp} className="text-slate-500 text-lg">
-                            Here is what actually sets Lumenia apart from a spreadsheet and four disconnected apps.
+                            Here is what actually sets Empire Lane Solution apart from a spreadsheet and four disconnected apps.
                         </motion.p>
                     </motion.div>
 
@@ -476,7 +476,7 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
                             From a first hello to a closed deal, in one place.
                         </motion.h2>
                         <motion.p variants={fadeUp} className="text-slate-500 text-lg">
-                            Here is the whole path a lead takes through Lumenia CRM, start to finish.
+                            Here is the whole path a lead takes through Empire Lane Solution, start to finish.
                         </motion.p>
                     </motion.div>
 
@@ -749,7 +749,7 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
                         </motion.h2>
                         <motion.p variants={fadeUp} className="text-slate-500 text-lg">
                             Still unsure?{' '}
-                            <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline font-medium">
+                            <a href="mailto:hello@empirelanesolution.com" className="text-brand-600 hover:underline font-medium">
                                 Email us directly.
                             </a>
                         </motion.p>
@@ -824,9 +824,9 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
                             className="lg:col-span-2 space-y-8">
 
                             {[
-                                { icon: Mail,    title: 'Email us',      value: 'hello@Empire Lane Solution.com',   sub: 'We reply within 24 hours', color: 'rgb(var(--brand-600))', bg: 'rgb(var(--brand-50))' },
+                                { icon: Mail,    title: 'Email us',      value: 'hello@empirelanesolution.com',   sub: 'We reply within 24 hours', color: 'rgb(var(--brand-600))', bg: 'rgb(var(--brand-50))' },
                                 { icon: Phone,   title: 'Call us',       value: '+92 335 445 5494',       sub: 'Available 24 hours',        color: 'rgb(var(--brand2-600))', bg: 'rgb(var(--brand2-50))' },
-                                { icon: MapPin,  title: 'Headquarters',  value: 'Lahore, Pakistan',        sub: 'Lumenia Lab Pvt. Ltd.',     color: '#475569', bg: '#F1F5F9' },
+                                { icon: MapPin,  title: 'Headquarters',  value: 'Lahore, Pakistan',        sub: 'Empire Lane Solution',     color: '#475569', bg: '#F1F5F9' },
                             ].map(({ icon: Icon, title, value, sub, color, bg }) => (
                                 <div key={title} className="flex items-start gap-4">
                                     <div className="w-11 h-11 rounded-2xl flex items-center justify-center shrink-0" style={{ background: bg }}>

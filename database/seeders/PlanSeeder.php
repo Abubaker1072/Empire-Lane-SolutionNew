@@ -99,7 +99,7 @@ class PlanSeeder extends Seeder
                 'name'                     => 'Max',
                 'slug'                     => 'premium',
                 'tagline'                  => 'Dialer, Email Campaigns, and Inbox together — plus WhatsApp the moment it launches.',
-                'description'              => '<p>Everything Lumenia CRM offers:</p><ul><li>Unlimited leads</li><li>Built-in Dialer</li><li>Email campaigns with AI-generated follow-ups</li><li>Connected Inbox (IMAP)</li><li>WhatsApp Campaigns & Auto-Response Bot (coming soon)</li></ul>',
+                'description'              => '<p>Everything Empire Lane Solution offers:</p><ul><li>Unlimited leads</li><li>Built-in Dialer</li><li>Email campaigns with AI-generated follow-ups</li><li>Connected Inbox (IMAP)</li><li>WhatsApp Campaigns & Auto-Response Bot (coming soon)</li></ul>',
                 'price_monthly'            => 20,
                 'price_monthly_original'   => null,
                 'price_yearly'             => 200,

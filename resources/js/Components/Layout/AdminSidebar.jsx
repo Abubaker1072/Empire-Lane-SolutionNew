@@ -62,7 +62,7 @@ export default function AdminSidebar({ open, onToggle }) {
           <LogoMark size={28} />
           {open && (
             <div className="min-w-0">
-              <span className="block font-extrabold text-[13.5px] text-white truncate tracking-tight leading-none">Lumenia CRM</span>
+              <span className="block font-extrabold text-[13.5px] text-white truncate tracking-tight leading-none">Empire Lane Solution</span>
               <span className="block text-[10px] text-brand-300/80 font-semibold uppercase tracking-[0.12em] mt-1">Super Admin</span>
             </div>
           )}

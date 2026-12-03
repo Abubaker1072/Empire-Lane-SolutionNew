@@ -62,8 +62,8 @@ export default function Products({ plans = [] }) {
     return (
         <>
             <SeoHead
-                title="Products & Services · Lumenia CRM"
-                description="The products and services Lumenia Lab offers as part of Lumenia CRM: lead management, pipelines, invoicing, campaigns, WhatsApp automation, and free business tools."
+                title="Products & Services · Empire Lane Solution"
+                description="The products and services Empire Lane Solution offers as part of Empire Lane Solution: lead management, pipelines, invoicing, campaigns, WhatsApp automation, and free business tools."
                 path="/products"
                 jsonLd={plans.length > 0 ? {
                     '@context': 'https://schema.org',
@@ -93,7 +93,7 @@ export default function Products({ plans = [] }) {
                         <p className="text-brand-600 text-xs font-bold uppercase tracking-widest mb-3">What we offer</p>
                         <h1 className="text-4xl sm:text-5xl font-black text-slate-900 mb-4">Products & Services</h1>
                         <p className="text-slate-500 text-lg">
-                            Lumenia CRM is sold by Lumenia Lab Pvt. Ltd. as a monthly or yearly subscription. Every
+                            Empire Lane Solution is sold by Empire Lane Solution as a monthly or yearly subscription. Every
                             workspace includes the core CRM below; higher tiers unlock campaigns and WhatsApp automation.
                         </p>
                     </div>

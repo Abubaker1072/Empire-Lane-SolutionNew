@@ -10,7 +10,7 @@ export default function Show({ blog }) {
   return (
     <>
       <SeoHead
-        title={`${blog.title} · LumeniaCRM`}
+        title={`${blog.title} · Empire Lane Solution`}
         description={blog.description || blog.subtitle}
         path={`/blog/${blog.slug}`}
         image={blog.image_url || undefined}
@@ -32,7 +32,7 @@ export default function Show({ blog }) {
         <header className="sticky top-0 z-50 bg-[rgb(var(--brand-tint))]/85 backdrop-blur-md border-b border-slate-100">
           <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
             <Link href="/" className="flex items-center gap-2">
-              <Logo size={32} showText={true} text="LumeniaCRM" textClassName="text-[17px] font-extrabold" />
+              <Logo size={32} showText={true} text="Empire Lane Solution" textClassName="text-[17px] font-extrabold" />
             </Link>
             <nav className="hidden md:flex items-center gap-6 text-[14px] font-semibold text-slate-600">
               <Link href="/" className="hover:text-brand-600 transition-colors">Home</Link>

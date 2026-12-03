@@ -65,10 +65,10 @@ export default function SiteFooter({ className = '' }) {
                     <div className="col-span-2 md:col-span-1">
                         <div className="flex items-center gap-2.5 mb-4">
                             <LogoMark size={32} />
-                            <span className="font-extrabold text-white text-[17px] tracking-tight leading-none">Lumenia CRM</span>
+                            <span className="font-extrabold text-white text-[17px] tracking-tight leading-none">Empire Lane Solution</span>
                         </div>
                         <p className="text-brand-100/70 text-sm leading-relaxed">
-                            A CRM for sales teams that actually want to use their CRM. By Lumenia Lab Pvt. Ltd.
+                            A CRM for sales teams that actually want to use their CRM. By Empire Lane Solution
                         </p>
                     </div>
 
@@ -112,13 +112,13 @@ export default function SiteFooter({ className = '' }) {
 
                 <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
                     <p className="text-brand-100/50 text-sm">
-                        © {new Date().getFullYear()} Lumenia Lab Pvt. Ltd. All rights reserved.
+                        © {new Date().getFullYear()} Empire Lane Solution All rights reserved.
                     </p>
                     <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6 text-center sm:text-left">
                         <span className="text-brand-100/50 text-sm">Lahore, Pakistan</span>
                         <a href="tel:+923354455494" className="text-brand-100/50 hover:text-white text-sm transition-colors">+92 335 445 5494</a>
-                        <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-100/50 hover:text-white text-sm transition-colors">
-                            hello@Empire Lane Solution.com
+                        <a href="mailto:hello@empirelanesolution.com" className="text-brand-100/50 hover:text-white text-sm transition-colors">
+                            hello@empirelanesolution.com
                         </a>
                     </div>
                 </div>

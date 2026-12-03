@@ -40,7 +40,7 @@ class DatabaseSeeder extends Seeder
             ?? Plan::first();
 
         $organization = Organization::create([
-            'name'             => 'Demo Workspace',
+            'name'             => 'Empire Lane Solution',
             'slug'             => 'demo',
             'plan_id'          => $basicPlan?->id,
             'plan_status'      => 'active',
