@@ -6,7 +6,7 @@ import {
   Plus, Clock, ChevronRight, FileText, Inbox, Sparkles,
   LogOut, Briefcase, FolderKanban, UsersRound, ChevronDown, BookOpen,
   MessageSquare, MessagesSquare, ClipboardList, ShieldCheck, BarChart3, LifeBuoy,
-  Phone, Wallet,
+  Phone, Wallet, Star,
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { LogoMark } from '@/Components/Common/Logo'
@@ -21,8 +21,9 @@ const navItems = [
     group: true,
     section: 'Sales',
     children: [
-      { label: 'All Leads',      href: '/leads',           icon: Users },
-      { label: 'Groups',         href: '/groups',          icon: UsersRound },
+      { label: 'All Leads',        href: '/leads',            icon: Users },
+      { label: 'Interested Leads', href: '/interested-leads', icon: Star },
+      { label: 'Groups',           href: '/groups',           icon: UsersRound },
       { label: 'Import',         href: '/import',          icon: Upload },
       { label: 'AI Lead Search', href: '/lead-generation', icon: Sparkles },
     ],
@@ -52,6 +53,7 @@ const navItems = [
 
   { label: 'Reports',    href: '/reports',   icon: BarChart3, permission: 'reports.view', section: 'Insights' },
   { label: 'Team',       href: '/settings/team', icon: ShieldCheck, permission: 'team.view', section: 'Insights' },
+  { label: 'Attendance', href: '/attendance',    icon: Clock, section: 'Insights' },
 
   { label: 'Support',    href: '/support',   icon: LifeBuoy, section: 'Help' },
   { label: 'Help & Docs', href: '/documentation', icon: BookOpen, section: 'Help' },
@@ -69,6 +71,8 @@ const COMPONENT_LABELS = {
   'Dashboard':        'Dashboard',
   'LeadGeneration/Index': 'AI Lead Search',
   'Leads/Index':      'All Leads',
+  'Leads/Interested': 'Interested Leads',
+  'Attendance/Index': 'Attendance',
   'Leads/Show':       'Lead Detail',
   'Leads/Create':     'New Lead',
   'Leads/Edit':       'Edit Lead',

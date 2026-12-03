@@ -137,7 +137,7 @@ export default function TermsAndConditions() {
                             <h2 className="text-xl font-bold text-slate-900 mb-3">11. Contact us</h2>
                             <p>
                                 Lumenia Lab Pvt. Ltd. — Lahore, Punjab, Pakistan<br />
-                                Email: <a href="mailto:hello@lumenialab.com" className="text-brand-600 hover:underline">hello@lumenialab.com</a><br />
+                                Email: <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a><br />
                                 Phone: <a href="tel:+923354455494" className="text-brand-600 hover:underline">+92 335 445 5494</a>
                             </p>
                         </section>

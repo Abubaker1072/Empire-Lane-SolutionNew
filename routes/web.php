@@ -141,6 +141,8 @@ Route::post('/admin/logout', [AdminAuthenticatedSessionController::class, 'destr
     ->middleware('auth:admin')->name('admin.logout');
 
 Route::middleware(['auth:admin'])->prefix('admin')->name('admin.')->group(function () {
+    Route::get('/interested-leads', [\App\Http\Controllers\Admin\InterestedLeadController::class, 'index'])->name('interested-leads.index');
+    Route::post('/interested-leads/{lead}/remark', [\App\Http\Controllers\Admin\InterestedLeadController::class, 'updateRemark'])->name('interested-leads.remark');
     Route::get('/',                              [AdminDashboardController::class, 'index'])->name('dashboard');
     Route::get('/users',                         [AdminUserController::class, 'index'])->name('users.index');
     Route::post('/users/{user}/impersonate',     [AdminUserController::class, 'impersonate'])->name('users.impersonate');
@@ -305,6 +307,9 @@ Route::middleware(['auth'])->group(function () {
 
     // Leads
     Route::get('/leads',               [LeadController::class, 'index'])->name('leads.index');
+    Route::get('/interested-leads',    [LeadController::class, 'interested'])->name('leads.interested');
+    Route::post('/leads/{lead}/push-interested', [LeadController::class, 'pushInterested'])->name('leads.push-interested');
+    Route::post('/leads/{lead}/push-admin',      [LeadController::class, 'pushAdmin'])->name('leads.push-admin');
     Route::get('/leads/search',        [LeadController::class, 'search'])->name('leads.search');
     Route::get('/leads/create',        [LeadController::class, 'create'])->name('leads.create');
     Route::post('/leads',              [LeadController::class, 'store'])->name('leads.store');
@@ -362,6 +367,13 @@ Route::middleware(['auth'])->group(function () {
     Route::delete('/groups/{group}',             [LeadGroupController::class, 'destroy'])->name('groups.destroy');
     Route::post('/groups/{group}/leads',         [LeadGroupController::class, 'addLeads'])->name('groups.leads.add');
     Route::delete('/groups/{group}/leads',       [LeadGroupController::class, 'removeLeads'])->name('groups.leads.remove');
+    Route::post('/groups/{group}/push-interested', [LeadGroupController::class, 'pushInterested'])->name('groups.push-interested');
+    Route::post('/groups/{group}/push-admin',      [LeadGroupController::class, 'pushAdmin'])->name('groups.push-admin');
+
+    // Attendance
+    Route::get('/attendance',            [\App\Http\Controllers\AttendanceController::class, 'index'])->name('attendance.index');
+    Route::post('/attendance/check-in',  [\App\Http\Controllers\AttendanceController::class, 'checkIn'])->name('attendance.check-in');
+    Route::post('/attendance/check-out', [\App\Http\Controllers\AttendanceController::class, 'checkOut'])->name('attendance.check-out');
 
     // Lead Capture Forms
     Route::get('/forms',                        [FormController::class, 'index'])->name('forms.index');

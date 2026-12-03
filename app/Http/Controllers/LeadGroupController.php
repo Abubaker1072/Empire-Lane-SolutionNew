@@ -147,4 +147,30 @@ class LeadGroupController extends Controller
 
         return response()->json($groups);
     }
+
+    public function pushInterested(Request $request, LeadGroup $group)
+    {
+        $group->update(['is_interested' => true]);
+
+        $group->leads()->update([
+            'is_interested'           => true,
+            'pushed_to_interested_at' => now(),
+            'pushed_to_interested_by' => $request->user()->id,
+        ]);
+
+        return back()->with('success', 'Group and its leads pushed to Interested.');
+    }
+
+    public function pushAdmin(Request $request, LeadGroup $group)
+    {
+        $group->update(['pushed_to_admin' => true]);
+
+        $group->leads()->update([
+            'pushed_to_admin'    => true,
+            'pushed_to_admin_at' => now(),
+            'pushed_to_admin_by' => $request->user()->id,
+        ]);
+
+        return back()->with('success', 'Group and its leads pushed to Admin.');
+    }
 }

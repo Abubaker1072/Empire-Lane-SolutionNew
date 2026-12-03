@@ -749,7 +749,7 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
                         </motion.h2>
                         <motion.p variants={fadeUp} className="text-slate-500 text-lg">
                             Still unsure?{' '}
-                            <a href="mailto:hello@lumenialab.com" className="text-brand-600 hover:underline font-medium">
+                            <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline font-medium">
                                 Email us directly.
                             </a>
                         </motion.p>
@@ -824,7 +824,7 @@ export default function Welcome({ appUrl, chatbot = {}, paddle = {}, country = n
                             className="lg:col-span-2 space-y-8">
 
                             {[
-                                { icon: Mail,    title: 'Email us',      value: 'hello@lumenialab.com',   sub: 'We reply within 24 hours', color: 'rgb(var(--brand-600))', bg: 'rgb(var(--brand-50))' },
+                                { icon: Mail,    title: 'Email us',      value: 'hello@Empire Lane Solution.com',   sub: 'We reply within 24 hours', color: 'rgb(var(--brand-600))', bg: 'rgb(var(--brand-50))' },
                                 { icon: Phone,   title: 'Call us',       value: '+92 335 445 5494',       sub: 'Available 24 hours',        color: 'rgb(var(--brand2-600))', bg: 'rgb(var(--brand2-50))' },
                                 { icon: MapPin,  title: 'Headquarters',  value: 'Lahore, Pakistan',        sub: 'Lumenia Lab Pvt. Ltd.',     color: '#475569', bg: '#F1F5F9' },
                             ].map(({ icon: Icon, title, value, sub, color, bg }) => (

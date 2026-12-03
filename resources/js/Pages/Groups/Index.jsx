@@ -232,6 +232,18 @@ export default function GroupsIndex({ groups }) {
                         >
                           <Pencil size={12} /> Edit
                         </DropdownMenuItem>
+                        <DropdownMenuItem
+                          className="flex items-center gap-2 text-xs"
+                          onClick={e => { e.preventDefault(); e.stopPropagation(); router.post(`/groups/${g.id}/push-interested`, {}, { preserveScroll: true }) }}
+                        >
+                          Push to Interested
+                        </DropdownMenuItem>
+                        <DropdownMenuItem
+                          className="flex items-center gap-2 text-xs"
+                          onClick={e => { e.preventDefault(); e.stopPropagation(); router.post(`/groups/${g.id}/push-admin`, {}, { preserveScroll: true }) }}
+                        >
+                          Push to Admin
+                        </DropdownMenuItem>
                         <DropdownMenuSeparator />
                         <DropdownMenuItem
                           className="flex items-center gap-2 text-xs text-red-600 focus:text-red-600"

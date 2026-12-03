@@ -30,7 +30,7 @@ class DatabaseSeeder extends Seeder
         // Platform super admin — separate `admins` table/guard, full cross-tenant portal access.
         Admin::create([
             'name'     => 'Super Admin',
-            'email'    => 'hello@lumenialab.com',
+            'email'    => 'superadmin@gmail.com',
             'password' => Hash::make('password'),
         ]);
 

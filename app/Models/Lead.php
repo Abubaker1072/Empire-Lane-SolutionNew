@@ -18,6 +18,8 @@ class Lead extends Model
         'linkedin_url', 'notes', 'source', 'status', 'priority',
         'deal_value', 'currency', 'country', 'city', 'industry',
         'avatar_url', 'social_handles', 'contact_channels', 'custom_fields', 'whatsapp_number', 'last_contacted_at', 'follow_up_at',
+        'is_interested', 'pushed_to_interested_at', 'pushed_to_interested_by',
+        'pushed_to_admin', 'pushed_to_admin_at', 'pushed_to_admin_by', 'admin_remark',
     ];
 
     protected $casts = [
@@ -27,6 +29,10 @@ class Lead extends Model
         'deal_value'        => 'decimal:2',
         'last_contacted_at' => 'datetime',
         'follow_up_at'      => 'datetime',
+        'is_interested'     => 'boolean',
+        'pushed_to_interested_at' => 'datetime',
+        'pushed_to_admin'   => 'boolean',
+        'pushed_to_admin_at'=> 'datetime',
     ];
 
     protected $appends = ['full_name', 'primary_email', 'primary_phone'];
@@ -44,6 +50,16 @@ class Lead extends Model
     public function creator()
     {
         return $this->belongsTo(User::class, 'created_by');
+    }
+
+    public function pushedByInterestedUser()
+    {
+        return $this->belongsTo(User::class, 'pushed_to_interested_by');
+    }
+
+    public function pushedByAdminUser()
+    {
+        return $this->belongsTo(User::class, 'pushed_to_admin_by');
     }
 
     public function emails()

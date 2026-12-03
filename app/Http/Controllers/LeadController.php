@@ -658,4 +658,49 @@ class LeadController extends Controller
             'count' => $count,
         ]);
     }
+
+    public function interested(Request $request)
+    {
+        $search = $request->input('search');
+
+        $leads = Lead::with(['emails', 'phones', 'assignee:id,name', 'pushedByInterestedUser:id,name'])
+            ->where('is_interested', true)
+            ->when($search, function ($q) use ($search) {
+                $q->where(function ($sub) use ($search) {
+                    $sub->where('first_name', 'like', "%{$search}%")
+                        ->orWhere('last_name', 'like', "%{$search}%")
+                        ->orWhere('company', 'like', "%{$search}%");
+                });
+            })
+            ->orderByDesc('pushed_to_interested_at')
+            ->paginate(20)
+            ->withQueryString();
+
+        return Inertia::render('Leads/Interested', [
+            'leads'   => $leads,
+            'filters' => ['search' => $search],
+        ]);
+    }
+
+    public function pushInterested(Request $request, Lead $lead)
+    {
+        $lead->update([
+            'is_interested'           => true,
+            'pushed_to_interested_at' => now(),
+            'pushed_to_interested_by' => $request->user()->id,
+        ]);
+
+        return back()->with('success', 'Lead pushed to Interested.');
+    }
+
+    public function pushAdmin(Request $request, Lead $lead)
+    {
+        $lead->update([
+            'pushed_to_admin'    => true,
+            'pushed_to_admin_at' => now(),
+            'pushed_to_admin_by' => $request->user()->id,
+        ]);
+
+        return back()->with('success', 'Lead pushed to Admin.');
+    }
 }

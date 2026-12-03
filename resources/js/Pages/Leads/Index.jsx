@@ -513,6 +513,18 @@ export default function LeadsIndex({ leads, filters, filterOptions }) {
                 <Pencil size={13} /> Edit
               </Link>
             </DropdownMenuItem>
+            <DropdownMenuItem
+              className="flex items-center gap-2"
+              onClick={() => router.post(`/leads/${row.original.id}/push-interested`, {}, { preserveScroll: true })}
+            >
+              Push to Interested
+            </DropdownMenuItem>
+            <DropdownMenuItem
+              className="flex items-center gap-2"
+              onClick={() => router.post(`/leads/${row.original.id}/push-admin`, {}, { preserveScroll: true })}
+            >
+              Push to Admin
+            </DropdownMenuItem>
             <DropdownMenuSeparator />
             <DropdownMenuItem
               className="text-red-600 focus:text-red-600 flex items-center gap-2"

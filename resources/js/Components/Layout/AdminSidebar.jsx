@@ -1,6 +1,6 @@
 import { Link, usePage } from '@inertiajs/react'
 import {
-  LayoutDashboard, Users, Building2,
+  LayoutDashboard, Users, Building2, Star,
   Settings, PanelLeftClose, PanelLeftOpen, Mail, MessageSquare,
   MessageCircle, LifeBuoy, CreditCard, BookOpen, Bot, ScrollText, AlertTriangle, Receipt, Tag,
 } from 'lucide-react'
@@ -8,8 +8,9 @@ import { cn } from '@/lib/utils'
 import { LogoMark } from '@/Components/Common/Logo'
 
 const navItems = [
-  { label: 'Dashboard',     href: '/admin',                   icon: LayoutDashboard },
-  { label: 'Users',         href: '/admin/users',             icon: Users },
+  { label: 'Dashboard',        href: '/admin',                  icon: LayoutDashboard },
+  { label: 'Interested Leads', href: '/admin/interested-leads', icon: Star },
+  { label: 'Users',            href: '/admin/users',            icon: Users },
   { label: 'Organizations', href: '/admin/organizations',     icon: Building2 },
   { label: 'Plans',         href: '/admin/plans',             icon: CreditCard },
   { label: 'Billing',       href: '/admin/billing',           icon: Receipt },

@@ -117,8 +117,8 @@ export default function SiteFooter({ className = '' }) {
                     <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6 text-center sm:text-left">
                         <span className="text-brand-100/50 text-sm">Lahore, Pakistan</span>
                         <a href="tel:+923354455494" className="text-brand-100/50 hover:text-white text-sm transition-colors">+92 335 445 5494</a>
-                        <a href="mailto:hello@lumenialab.com" className="text-brand-100/50 hover:text-white text-sm transition-colors">
-                            hello@lumenialab.com
+                        <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-100/50 hover:text-white text-sm transition-colors">
+                            hello@Empire Lane Solution.com
                         </a>
                     </div>
                 </div>

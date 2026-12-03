@@ -27,7 +27,7 @@ export default function PrivacyPolicy() {
                                 Lumenia Lab Pvt. Ltd. ("Lumenia Lab", "we", "us") operates Lumenia CRM, a subscription
                                 software product for managing leads, sales pipelines, email and WhatsApp campaigns,
                                 invoicing, and client projects. This policy explains what data we collect through our
-                                website and application at {typeof window !== 'undefined' ? window.location.host : 'lumenialab.com'},
+                                website and application at {typeof window !== 'undefined' ? window.location.host : 'Empire Lane Solution.com'},
                                 why we collect it, and what control you have over it.
                             </p>
                         </section>
@@ -91,7 +91,7 @@ export default function PrivacyPolicy() {
                             <p>
                                 You can review, correct, export, or delete the data in your workspace at any time from
                                 your account settings. To request a full export or deletion of your account, email{' '}
-                                <a href="mailto:hello@lumenialab.com" className="text-brand-600 hover:underline">hello@lumenialab.com</a>{' '}
+                                <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a>{' '}
                                 and we'll act on it within a reasonable timeframe.
                             </p>
                         </section>
@@ -117,7 +117,7 @@ export default function PrivacyPolicy() {
                             <h2 className="text-xl font-bold text-slate-900 mb-3">9. Contact us</h2>
                             <p>
                                 Lumenia Lab Pvt. Ltd. — Lahore, Punjab, Pakistan<br />
-                                Email: <a href="mailto:hello@lumenialab.com" className="text-brand-600 hover:underline">hello@lumenialab.com</a><br />
+                                Email: <a href="mailto:hello@Empire Lane Solution.com" className="text-brand-600 hover:underline">hello@Empire Lane Solution.com</a><br />
                                 Phone: <a href="tel:+923354455494" className="text-brand-600 hover:underline">+92 335 445 5494</a>
                             </p>
                         </section>

@@ -14,6 +14,13 @@ class LeadGroup extends Model
         'name',
         'description',
         'color',
+        'is_interested',
+        'pushed_to_admin',
+    ];
+
+    protected $casts = [
+        'is_interested' => 'boolean',
+        'pushed_to_admin' => 'boolean',
     ];
 
     public function leads()
